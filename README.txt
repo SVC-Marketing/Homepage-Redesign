@@ -1,0 +1,8 @@
+Open index.html for the assembled preview.
+Modern Campus: insert homepage-section.html as a template include or source fragment inside your existing main landmark. Load homepage.css in the head and study.js once with defer. Publish images/ and fonts/ and change the relative image paths in markup to match your CMS location. CSS URLs are relative to homepage.css. Montserrat is bundled with its license.
+Important Dates are static Winter 2027 examples. Edit each time element and event title in homepage-section.html. Source https://www.skagit.edu/event-calendar/academic-calendar/
+Replace illustrative images with approved SVC photography before publishing.
+Search uses a local snapshot from https://www.skagit.edu/academics/degrees-certificates/ . Refresh the programs array when listings change. Search results use text fragments to highlight listings on that page in supported browsers. Other browsers open the directory. With scripts disabled the directory link still works. No live catalog integration. Review yearly enrollment in life.html against https://www.skagit.edu/about/ and team count against https://www.skagit.edu/campus-life/.
+
+Full homepage mockup
+Open index.html. header.html opens main, homepage-section.html contains the enrollment, program and campus life content, news.html goes immediately before the closing main tag, and footer.html follows main. Include frame.css and menu.js for the new sections. Use the live CMS header, video, search, news and calendar feeds and footer for production. The mockup uses a remotely hosted SVC campus video with a still fallback, sample dropdowns, Google site search, visual social icons only, and news/event examples from the supplied screenshots.
